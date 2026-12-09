@@ -5,17 +5,62 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - xiaohe
-  type: vmess
-  server: 103.14.27.207
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: farsnewsir.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: farsnewsir.pages.dev
 - name: 🇧🇷 BR 02 - xiaohe
+  type: vless
+  server: 104.20.0.89
+  port: 2053
+  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: farsnewsir.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: farsnewsir.pages.dev
+- name: 🇧🇷 BR 03 - xiaohe
+  type: vless
+  server: 104.20.0.89
+  port: 2053
+  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: farsnewsir.pages.dev
+  network: ws
+  ws-opts:
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: farsnewsir.pages.dev
+- name: 🇧🇷 BR 04 - xiaohe
+  type: vless
+  server: 104.20.0.89
+  port: 2053
+  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: farsnewsir.pages.dev
+  network: ws
+  ws-opts:
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: farsnewsir.pages.dev
+- name: 🇧🇷 BR 05 - xiaohe
   type: vmess
   server: 103.14.27.207
   port: 1270
@@ -26,7 +71,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇷 BR 03 - xiaohe
+- name: 🇧🇷 BR 06 - xiaohe
   type: vmess
   server: 103.14.27.207
   port: 1270
@@ -45,6 +90,9 @@ proxy-groups:
   - 🇧🇷 BR 01 - xiaohe
   - 🇧🇷 BR 02 - xiaohe
   - 🇧🇷 BR 03 - xiaohe
+  - 🇧🇷 BR 04 - xiaohe
+  - 🇧🇷 BR 05 - xiaohe
+  - 🇧🇷 BR 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -53,5 +101,8 @@ proxy-groups:
   - 🇧🇷 BR 01 - xiaohe
   - 🇧🇷 BR 02 - xiaohe
   - 🇧🇷 BR 03 - xiaohe
+  - 🇧🇷 BR 04 - xiaohe
+  - 🇧🇷 BR 05 - xiaohe
+  - 🇧🇷 BR 06 - xiaohe
 rules:
 - MATCH,PROXIES
