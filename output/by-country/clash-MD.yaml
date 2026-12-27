@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 158.173.196.72
+  servername: ''
 - name: 🇲🇩 MD 02 - xiaohe
   type: ss
   server: 158.173.196.73
